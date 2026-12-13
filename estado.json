@@ -1,15 +1,9 @@
 {
   "veredicto": "ACUMULAR",
-  "puntaje": 78,
-  "neta": 1.7103042037828955,
-  "fecha": "12/12/2026 04:41 UTC",
+  "puntaje": 73,
+  "neta": 1.6858147130639904,
+  "fecha": "13/12/2026 03:27 UTC",
   "noticias_vistas": [
-    "1874c1ca92c8",
-    "cbf0172df9a0",
-    "e2b1bca1a93e",
-    "e0a62b895af4",
-    "f37d2ed6cd9f",
-    "1cb45d18738c",
     "bb8137cc93d2",
     "ff7a2fb3c2ab",
     "fc5edaea1c13",
@@ -303,6 +297,12 @@
     "87229f949257",
     "180a3478e54c",
     "f7cc6c01acc3",
-    "75953abb4cd1"
+    "75953abb4cd1",
+    "e163e1614028",
+    "a27e47d11bc0",
+    "97fad18abe72",
+    "e1afc3c7d91c",
+    "7054ed66da8f",
+    "bac2cdf71627"
   ]
 }
