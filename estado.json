@@ -1,19 +1,9 @@
 {
   "veredicto": "ACUMULAR",
   "puntaje": 73,
-  "neta": 1.5916777946276182,
-  "fecha": "25/12/2026 18:00 UTC",
+  "neta": 1.597590648103193,
+  "fecha": "26/12/2026 17:04 UTC",
   "noticias_vistas": [
-    "9ce5ef684d8b",
-    "9afbd81cdc0b",
-    "33519cbc002e",
-    "253efad60a65",
-    "ac4dcbb78c98",
-    "7a2a44979a59",
-    "b9622f6f9174",
-    "1ce949dbfbaa",
-    "8f4c53f49bc0",
-    "c67f00ddc299",
     "2a1716a8f548",
     "509759a267f6",
     "7f1a6b7cf6f2",
@@ -303,6 +293,16 @@
     "03b40ed2e7e4",
     "e3feee9b13df",
     "0c9f293e59ea",
-    "a64cc2ad1d5f"
+    "a64cc2ad1d5f",
+    "6af21050b8f5",
+    "dcdb7bc0bc24",
+    "fded0dffd955",
+    "2a9e817abd48",
+    "72f5206ec887",
+    "bd9640a86b06",
+    "b6c6a2da2d37",
+    "402e59b69e76",
+    "e2284de5767e",
+    "80d16f41da0f"
   ]
 }
